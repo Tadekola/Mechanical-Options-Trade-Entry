@@ -1,0 +1,3 @@
+"""
+Core volatility analysis functionality.
+"""

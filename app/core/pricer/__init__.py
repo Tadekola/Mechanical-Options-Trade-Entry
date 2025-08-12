@@ -1,0 +1,3 @@
+"""
+Core option pricing functionality.
+"""

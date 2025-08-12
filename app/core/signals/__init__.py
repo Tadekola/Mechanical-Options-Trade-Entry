@@ -1,0 +1,3 @@
+"""
+Core signal generation functionality.
+"""
